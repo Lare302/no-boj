@@ -1,0 +1,25 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "lare302.no-boj",
+	"name": "No BOJ",
+	"version": "v1.0.0",
+	"developer": "Lare302",
+	"tags": ["online", "joke", "interface"],
+	"description": "Hides Blade of Justice from your Geometry Dash",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"enable": {
+            "name": "Enable/Disable \"No BOJ\" Mod",
+            "type": "bool",
+			"default": true
+        }
+	}
+}
